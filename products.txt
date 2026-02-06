@@ -1,0 +1,6 @@
+Vitamin C Serum, Garnier, 10, 1000.0, France
+Skin Cleanser, Cetaphil, 20, 280.0, Switzerland
+Sunscreen, Aqualogica, 25, 700.0, India
+Fasewash, CeraVe, 25, 1000.0, America
+Dove, 4, 4, 4.0, 4
+Shampoo, Dove, 35, 120.0, UK
